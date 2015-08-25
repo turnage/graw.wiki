@@ -18,9 +18,9 @@ Writing a graw bot means writing a go struct that implements interfaces graw loo
 
 graw can listen to different kinds of events on Reddit.
 
-To listen to new posts, implement the [PostHandler interface](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/internal/monitor/handlers.go#L9). You will select subreddits later.
+To listen to new posts, implement the [PostHandler interface](https://godoc.org/github.com/turnage/graw/api#PostHandler). You will select subreddits later.
 
-To listen to new messages your bot's inbox, implement the [InboxHandler interface](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/internal/monitor/handlers.go#L18).
+To listen to new messages your bot's inbox, implement the [InboxHandler interface](https://godoc.org/github.com/turnage/graw/api#InboxHandler).
 
 graw will know what interfaces your bot implements.
 
@@ -30,17 +30,13 @@ If you find another source of events interesting, please [suggest it in an issue
 
 There are more interfaces to choose from, in addition to events, depending on what your bot needs.
 
-If your bot needs to load resources, implement the [Loader interface](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/api.go#L51).
-
-If your bot needs to act on Reddit (make posts, comments, etc), then implement the [Actor interface](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/api.go#L43) to receive the [Engine's interface](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/api.go#L8).
-
-If you want to handle errors instead of dying on them, implement the [Failer interface](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/api.go#L64) and graw will let you decide.
+View them in the [godoc](https://godoc.org/github.com/turnage/graw/api).
 
 Once you've implemented everything you want, pass the bot to graw.
 
 #### Give graw The Bot
 
-graw has one accessible function: [Run](https://github.com/turnage/graw/blob/dd49c13c3ed1387cbc4068907aea7ef720f9b648/graw.go#L13).
+graw has [one accessible function](https://godoc.org/github.com/turnage/graw).
 
 Pass the name of your user agent file, the bot, and a selection of subreddits to run against, and graw will run it forever.
 
