@@ -14,25 +14,21 @@ graw reads your bot's identity from what it calls a "user agent file". Fill out 
 
 Writing a graw bot means writing a go struct that implements interfaces graw looks for. graw will feed your bot the things it chooses to handle, and ignore the ones it doesn't.
 
-#### Choose Events
+#### Choose Behaviors
 
 graw can listen to different kinds of events on Reddit.
 
 To listen to new posts, implement the [PostHandler interface](https://godoc.org/github.com/turnage/graw/api#PostHandler). You will select subreddits later.
 
-To listen to new messages your bot's inbox, implement the [InboxHandler interface](https://godoc.org/github.com/turnage/graw/api#InboxHandler).
+To listen to new messages your bot's inbox, implement the [MessageHandler interface](https://godoc.org/github.com/turnage/graw/api#MessageHandler).
+
+There are [many to choose from](https://godoc.org/github.com/turnage/graw/api)!
+
+Some of these interfaces don't relate directly to Reddit events, but allow you to control how graw treats your bot.
 
 graw will know what interfaces your bot implements.
 
 If you find another source of events interesting, please [suggest it in an issue](https://github.com/turnage/graw/issues/new?labels=enhancement)!
-
-#### Customize The Bot
-
-There are more interfaces to choose from, in addition to events, depending on what your bot needs.
-
-View them in the [godoc](https://godoc.org/github.com/turnage/graw/api).
-
-Once you've implemented everything you want, pass the bot to graw.
 
 #### Give graw The Bot
 
