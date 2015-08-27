@@ -2,19 +2,19 @@
 
 Quick start guide.
 
-### Register Your Bot With Reddit
+### Register your bot with Reddit
 
 Log into the Reddit account your bot will control, and follow Reddit's [tutorial on registering a bot](https://github.com/reddit/reddit/wiki/OAuth2).
 
-### Tell graw Who It Is
+### Tell graw who it is
 
 graw reads your bot's identity from what it calls a "user agent file". Fill out this [template](https://github.com/turnage/graw/blob/master/useragent.protobuf.template) to make one. If you are using vcs, be sure to add this file to your ignore list so you don't accidentally check in your credentials.
 
-### Write Your Bot
+### Write your bot
 
 Writing a graw bot means writing a go struct that implements interfaces graw looks for. graw will feed your bot the things it chooses to handle, and ignore the ones it doesn't.
 
-#### Choose Behaviors
+#### Choose behaviors
 
 graw can listen to different kinds of events on Reddit.
 
@@ -30,7 +30,7 @@ graw will know what interfaces your bot implements.
 
 If you find another source of events interesting, please [suggest it in an issue](https://github.com/turnage/graw/issues/new?labels=enhancement)!
 
-#### Give graw The Bot
+#### Give graw the bot
 
 graw has [one accessible function](https://godoc.org/github.com/turnage/graw).
 
