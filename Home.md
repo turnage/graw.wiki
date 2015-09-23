@@ -6,9 +6,19 @@ Quick start guide.
 
 Log into the Reddit account your bot will control, and follow Reddit's [tutorial on registering a bot](https://github.com/reddit/reddit/wiki/OAuth2).
 
+Unless you know better, assume bots you write with graw are "script apps" when registering your app with reddit.
+
+Your redirect uri, if required, can be garbage.
+
 ### Tell graw who it is
 
 graw reads your bot's identity from what it calls a "user agent file". Fill out this [template](https://github.com/turnage/graw/blob/master/useragent.protobuf.template) to make one. If you are using vcs, be sure to add this file to your ignore list so you don't accidentally check in your credentials.
+
+To find your credentials, log into the bot's account -> preferences -> apps. The "client id" is the unlabeled string beneath the app name, and all other fields should be labeled.
+
+The "user agent" field must contain all of the information the template describes. This is an example featured in [Reddit's tutorial](https://github.com/reddit/reddit/wiki/API):
+
+    android:com.example.myredditapp:v1.2.3 (by /u/kemitche)
 
 ### Write your bot
 
