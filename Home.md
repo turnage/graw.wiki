@@ -38,7 +38,7 @@ Some of these interfaces don't relate directly to Reddit events, but allow you t
 
 graw will know what interfaces your bot implements.
 
-If you find another source of events interesting, please [suggest it in an issue](https://github.com/turnage/graw/issues/new?labels=enhancement)!
+If you find another source of events interesting, please [suggest it on the mailing list](https://groups.google.com/forum/#!forum/graw-users)!
 
 #### Give graw the bot
 
