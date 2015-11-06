@@ -32,7 +32,7 @@ To listen to new posts, implement the [PostHandler interface](https://godoc.org/
 
 To listen to new messages your bot's inbox, implement the [MessageHandler interface](https://godoc.org/github.com/turnage/graw/api#MessageHandler).
 
-There are [many to choose from](https://godoc.org/github.com/turnage/graw/api)!
+There are [many to choose from](https://godoc.org/github.com/turnage/graw/internal/botfaces)!
 
 Some of these interfaces don't relate directly to Reddit events, but allow you to control how graw treats your bot.
 
@@ -42,8 +42,10 @@ If you find another source of events interesting, please [suggest it in an issue
 
 #### Give graw the bot
 
-graw has [one accessible function](https://godoc.org/github.com/turnage/graw).
+graw has [two runner functions](https://godoc.org/github.com/turnage/graw), one moving forward and the other backward in time.
 
 Pass the name of your user agent file, the bot, and a selection of subreddits to run against, and graw will run it forever.
 
-Here is the [full example program](https://gist.github.com/turnage/468f981f3b1e85bb19f2) from the readme.
+Important note about scraping: most of Reddit's listing endpoints cache a maximum of 1000 things. graw will feed these to your bot in a matter of seconds, and then nothing will happen. graw does not quit when this is done because it won't assume it knows better than you. Your bot may wish to scrape users. It's recommended to keep track of when your jobs are done (by counting or timing) and stop the engine yourself. If you have alternative suggestion for how to handle this in later versions, please post in the [mailing list](https://groups.google.com/forum/#!forum/graw-users).
+
+Here is the [example program](https://gist.github.com/turnage/468f981f3b1e85bb19f2) from the readme.
