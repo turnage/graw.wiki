@@ -16,12 +16,8 @@ An agent file provides an identity for the bot that it can authenticate with Red
 
 ### give graw your bot
 
-graw has [two runner functions](https://godoc.org/github.com/turnage/graw), one moving forward and the other backward in time.
-
-Pass the name of your user agent file, the bot, and a selection of subreddits to run against, and graw will run it forever.
-
-Important note about moving backward: most of Reddit's listing endpoints cache a maximum of 1000 things. graw will feed these to your bot in a matter of seconds, and then nothing will happen. It's recommended to keep track of when your jobs are done (by counting or timing) and stop the engine. If you have an alternative suggestion for how to handle this in later versions, please post in the [mailing list](https://groups.google.com/forum/#!forum/graw-users).
+graw has [one runner function](https://godoc.org/github.com/turnage/graw). Pass the name of your useragent file, the bot, and a selection of subreddits to run against, and graw will run it forever.
 
 ---
 
-[Here is an example graw bot.](https://gist.github.com/turnage/468f981f3b1e85bb19f2)
+[Here are two example graw bots.](https://gist.github.com/turnage/468f981f3b1e85bb19f2)
