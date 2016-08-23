@@ -4,9 +4,9 @@ graw requires two things to run a bot.
 
 A bot struct is a Go struct that implements interfaces to handle events on Reddit. Any event the bot struct can handle, graw will start monitoring and feed the bot struct. For a comprehensive list of all interfaces graw supports, see the [godoc for the botfaces package](https://godoc.org/github.com/turnage/graw/botfaces).
 
-To listen to new posts, implement the [PostHandler interface](https://godoc.org/github.com/turnage/graw/internal/botfaces#PostHandler). You will select subreddits later.
+To listen to new posts, implement the [PostHandler interface](https://godoc.org/github.com/turnage/graw/botfaces#PostHandler). You will select subreddits later.
 
-To listen to new messages your bot's inbox, implement the [MessageHandler interface](https://godoc.org/github.com/turnage/graw/internal/botfaces#MessageHandler).
+To listen to new messages your bot's inbox, implement the [MessageHandler interface](https://godoc.org/github.com/turnage/graw/botfaces#MessageHandler).
 
 If you find another source of events interesting, please [suggest it on the mailing list](https://groups.google.com/forum/#!forum/graw-users)!
 
